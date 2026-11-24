@@ -1,5 +1,12 @@
 # matrix-bot-sdk
 
+----
+
+> [!IMPORTANT]
+> This repo is archived in favour of a fork which has better maintenance. Try [element-hq/matrix-bot-sdk](https://github.com/element-hq/matrix-bot-sdk) instead of this project.
+
+----
+
 [![npm version](https://badge.fury.io/js/matrix-bot-sdk.svg)](https://www.npmjs.com/package/matrix-bot-sdk)
 
 TypeScript/JavaScript SDK for Matrix bots. For help and support, visit [#matrix-bot-sdk:t2bot.io](https://matrix.to/#/#matrix-bot-sdk:t2bot.io)
